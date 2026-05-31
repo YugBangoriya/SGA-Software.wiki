@@ -33,11 +33,11 @@ A deep-dive into every technology in the stack, with the reasoning behind each c
 
 ---
 
-### 3. CS Concepts in Practice
+### 3. The Build — A Chronicle
 
-Seven computer science domains mapped directly to specific code-level decisions in SGA Software — not explained at a textbook level, but shown exactly where they appear in a real deployed product. Covers database design and normalisation trade-offs in the Firestore data model, the two-layer RBAC implementation and how JWT custom claims work in Firestore security rules, HCI principles behind every major UI decision, the networking model behind Firebase and the webhook architecture for messaging, software engineering principles in the modular codebase structure, OS scheduling concepts in the Cloud Functions reminder system, and DSA choices in search and state management.
+The chronological story of how SGA Software went from a conversation to a deployed product. Covers the initial client discovery session and what it revealed about the business's fragmentation, the design phase where the PRD and architecture were committed to before the first file was created, the phase-by-phase progression of the twelve-month build, the first client review session and the features it produced that weren't in any plan, three days of systematic testing and what that experience was actually like, deployment day and the specific problems that only surface when you go from localhost to a live URL, and the post-launch iterations that real usage forced. This page does not cover the philosophical arguments about building with AI (Page 5), the specific bugs and root cause analyses (Page 6), or the retrospective on what I'd do differently (Page 8). It covers what actually happened, in order.
 
-**Read this if:** You want to see how academic CS concepts translate into real product decisions — not in theory, but in an actual codebase.
+**Read this if:** You want the full story of the build — the decisions, the turning points, the client moments, and what a twelve-module software project looks like from first conversation to live product.
 
 ---
 
@@ -67,9 +67,9 @@ Eight real bugs documented from the testing phase and post-deployment period —
 
 ### 7. Academic to Product Bridge
 
-A direct mapping of every relevant completed course to the specific features, decisions, and implementations it produced in SGA Software. Covers fourteen courses across Computer Science, Mathematics, Supply Chain, Entrepreneurship, and Ethics — each mapped with the specificity the relationship deserves. DBMS maps to the 14-collection data model, normalisation trade-offs, the Firestore transaction in the invoice approval workflow, and the append-only audit log. Cyber Security maps to the two-layer RBAC implementation and JWT claim enforcement. Networks maps to the webhook architecture and TLS in transit. HCI maps to specific UI decisions traceable to Nielsen's heuristics. And more.
+A direct, course-by-course accounting of what was studied and exactly what it produced in SGA Software — stated as specifically as possible. Covers fourteen courses across Computer Science, Mathematics, Supply Chain Analytics, Entrepreneurship, and Ethics. For each one: the concept that transferred, and the specific feature, decision, or architectural constraint it generated. DBMS maps to the invoice denormalisation decision and the Firestore transaction in the approval workflow. Cyber Security maps to the two-layer RBAC implementation and the JWT claim enforcement model. Networks maps to the webhook architecture choice. HCI maps to specific UI decisions traceable to Nielsen's heuristics. No repeated technical implementation detail — this page is the proof of the academic-to-product connection, stated directly.
 
-**Read this if:** You want to see how academic foundations translate into product decisions — or if you want evidence that a CS degree and the software that came out of it are actually connected.
+**Read this if:** You want to see whether the coursework and the codebase are actually connected — or if you want the credibility of knowing that every architectural decision in this product has a formal academic foundation behind it.
 
 ---
 
